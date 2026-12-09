@@ -2,7 +2,7 @@
 name = "base-web-multipart"
 version = "0.1.1"
 edition = "2024"
-rust-version = "1.87"
+rust-version = "1.88"
 license = "MIT"
 description = "Sans-I/O parsing and writing of MIME multipart bodies, following RFC 2046 and RFC 7578"
 repository = "https://github.com/base-rs/base-web-multipart"
