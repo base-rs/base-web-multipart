@@ -15,9 +15,6 @@ include = ["src/**", "context/**", "Cargo.toml", "readme.md", "license.md", "rel
 members = ["bake"]
 resolver = "3"
 
-[workspace.metadata.bake.release]
-reviewers = ["base-rs/maintainers"]
-
 [dependencies]
 base-message = "0.1"
 base-web-media-type = "0.1"
